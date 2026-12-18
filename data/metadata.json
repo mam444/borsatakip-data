@@ -1,11 +1,25 @@
 {
-  "lastUpdated": 1797558136184,
+  "lastUpdated": 1797577986327,
   "dataSource": "GitHub Actions + Yahoo Finance (chart-meta)",
   "isStale": true,
-  "quotesCount": 37,
-  "chartsCount": 37,
+  "quotesCount": 23,
+  "chartsCount": 23,
   "totalSymbols": 38,
   "failedSymbols": [
-    "KOZAL.IS"
+    "THYAO.IS",
+    "GARAN.IS",
+    "AKBNK.IS",
+    "ISCTR.IS",
+    "YKBNK.IS",
+    "KCHOL.IS",
+    "SAHOL.IS",
+    "BIMAS.IS",
+    "ASELS.IS",
+    "EREGL.IS",
+    "TUPRS.IS",
+    "PGSUS.IS",
+    "SISE.IS",
+    "KOZAL.IS",
+    "TOASO.IS"
   ]
 }
