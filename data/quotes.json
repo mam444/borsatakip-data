@@ -13,7 +13,7 @@
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240810729,
+    "lastUpdated": 1798254461362,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -31,7 +31,7 @@
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240811086,
+    "lastUpdated": 1798254461717,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -45,11 +45,11 @@
     "regularMarketOpen": 59,
     "regularMarketDayHigh": 59.349998474121094,
     "regularMarketDayLow": 58.70000076293945,
-    "regularMarketVolume": 54941792,
+    "regularMarketVolume": 36496683,
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240811448,
+    "lastUpdated": 1798254462066,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -67,7 +67,7 @@
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240811811,
+    "lastUpdated": 1798254462411,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -85,7 +85,7 @@
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240812166,
+    "lastUpdated": 1798254462765,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -103,7 +103,7 @@
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240812533,
+    "lastUpdated": 1798254463120,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -121,7 +121,7 @@
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240812886,
+    "lastUpdated": 1798254463482,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -139,7 +139,7 @@
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240813243,
+    "lastUpdated": 1798254463833,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -157,7 +157,7 @@
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240813601,
+    "lastUpdated": 1798254464187,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -175,7 +175,7 @@
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240813959,
+    "lastUpdated": 1798254464537,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -193,7 +193,7 @@
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240814317,
+    "lastUpdated": 1798254464886,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -211,7 +211,7 @@
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240814671,
+    "lastUpdated": 1798254465237,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -229,7 +229,7 @@
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240815042,
+    "lastUpdated": 1798254465586,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -247,7 +247,7 @@
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240815786,
+    "lastUpdated": 1798254466277,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -265,7 +265,7 @@
     "currency": "USD",
     "fullExchangeName": "NMS",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240816147,
+    "lastUpdated": 1798254466623,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -283,7 +283,7 @@
     "currency": "USD",
     "fullExchangeName": "NMS",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240816506,
+    "lastUpdated": 1798254466971,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -301,7 +301,7 @@
     "currency": "USD",
     "fullExchangeName": "NMS",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240816862,
+    "lastUpdated": 1798254467324,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -319,7 +319,7 @@
     "currency": "USD",
     "fullExchangeName": "NMS",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240817217,
+    "lastUpdated": 1798254467649,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -337,7 +337,7 @@
     "currency": "USD",
     "fullExchangeName": "NMS",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240817577,
+    "lastUpdated": 1798254468004,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -355,7 +355,7 @@
     "currency": "USD",
     "fullExchangeName": "NMS",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240817940,
+    "lastUpdated": 1798254468355,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -373,7 +373,7 @@
     "currency": "USD",
     "fullExchangeName": "NMS",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240818307,
+    "lastUpdated": 1798254468702,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -391,7 +391,7 @@
     "currency": "USD",
     "fullExchangeName": "NYQ",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240818662,
+    "lastUpdated": 1798254469056,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -409,7 +409,7 @@
     "currency": "USD",
     "fullExchangeName": "NYQ",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240819049,
+    "lastUpdated": 1798254469409,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -427,7 +427,7 @@
     "currency": "USD",
     "fullExchangeName": "NYQ",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240819417,
+    "lastUpdated": 1798254469756,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -445,7 +445,7 @@
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240819770,
+    "lastUpdated": 1798254470103,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -463,7 +463,7 @@
     "currency": "TRY",
     "fullExchangeName": "IST",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240820125,
+    "lastUpdated": 1798254470450,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -481,7 +481,7 @@
     "currency": "USD",
     "fullExchangeName": "SNP",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240820481,
+    "lastUpdated": 1798254470800,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -499,7 +499,7 @@
     "currency": "USD",
     "fullExchangeName": "NIM",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240820882,
+    "lastUpdated": 1798254471147,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -517,7 +517,7 @@
     "currency": "USD",
     "fullExchangeName": "DJI",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240821247,
+    "lastUpdated": 1798254471491,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -535,7 +535,7 @@
     "currency": "EUR",
     "fullExchangeName": "GER",
     "marketState": "CLOSED",
-    "lastUpdated": 1798240821605,
+    "lastUpdated": 1798254471814,
     "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
@@ -552,9 +552,9 @@
     "regularMarketVolume": 0,
     "currency": "TRY",
     "fullExchangeName": "CCY",
-    "marketState": "REGULAR",
-    "lastUpdated": 1798240821963,
-    "dataStatus": "realtime",
+    "marketState": "CLOSED",
+    "lastUpdated": 1798254472166,
+    "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
   {
@@ -570,9 +570,9 @@
     "regularMarketVolume": 0,
     "currency": "TRY",
     "fullExchangeName": "CCY",
-    "marketState": "REGULAR",
-    "lastUpdated": 1798240822318,
-    "dataStatus": "realtime",
+    "marketState": "CLOSED",
+    "lastUpdated": 1798254472519,
+    "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
   {
@@ -588,9 +588,9 @@
     "regularMarketVolume": 0,
     "currency": "TRY",
     "fullExchangeName": "CCY",
-    "marketState": "REGULAR",
-    "lastUpdated": 1798240822681,
-    "dataStatus": "realtime",
+    "marketState": "CLOSED",
+    "lastUpdated": 1798254472899,
+    "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
   {
@@ -606,9 +606,9 @@
     "regularMarketVolume": 0,
     "currency": "TRY",
     "fullExchangeName": "CCY",
-    "marketState": "REGULAR",
-    "lastUpdated": 1798240823039,
-    "dataStatus": "realtime",
+    "marketState": "CLOSED",
+    "lastUpdated": 1798254473246,
+    "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
   {
@@ -624,44 +624,44 @@
     "regularMarketVolume": 0,
     "currency": "TRY",
     "fullExchangeName": "CCY",
-    "marketState": "REGULAR",
-    "lastUpdated": 1798240823405,
-    "dataStatus": "realtime",
+    "marketState": "CLOSED",
+    "lastUpdated": 1798254473594,
+    "dataStatus": "eod",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
   {
     "symbol": "BTC-USD",
     "shortName": "Bitcoin USD",
-    "regularMarketPrice": 49883.18,
-    "regularMarketChange": 690.3680000000022,
-    "regularMarketChangePercent": 1.4033920240217255,
-    "regularMarketPreviousClose": 49192.812,
-    "regularMarketOpen": 49188.2890625,
-    "regularMarketDayHigh": 50654.328125,
-    "regularMarketDayLow": 49078.0703125,
-    "regularMarketVolume": 58660319232,
+    "regularMarketPrice": 49484.79,
+    "regularMarketChange": -373.09300000000076,
+    "regularMarketChangePercent": -0.7483129598583252,
+    "regularMarketPreviousClose": 49857.883,
+    "regularMarketOpen": 49860.25,
+    "regularMarketDayHigh": 50070.12890625,
+    "regularMarketDayLow": 49424.609375,
+    "regularMarketVolume": 7526100992,
     "currency": "USD",
     "fullExchangeName": "CCC",
     "marketState": "REGULAR",
-    "lastUpdated": 1798240823769,
+    "lastUpdated": 1798254473973,
     "dataStatus": "realtime",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   },
   {
     "symbol": "ETH-USD",
     "shortName": "Ethereum USD",
-    "regularMarketPrice": 1589.15,
-    "regularMarketChange": 29.04880000000003,
-    "regularMarketChangePercent": 1.8619817740028677,
-    "regularMarketPreviousClose": 1560.1012,
-    "regularMarketOpen": 1560.5699462890625,
-    "regularMarketDayHigh": 1623.449951171875,
-    "regularMarketDayLow": 1554.989990234375,
-    "regularMarketVolume": 29076300800,
+    "regularMarketPrice": 1570.52,
+    "regularMarketChange": -17.37220000000002,
+    "regularMarketChangePercent": -1.094041522466073,
+    "regularMarketPreviousClose": 1587.8922,
+    "regularMarketOpen": 1587.6500244140625,
+    "regularMarketDayHigh": 1592.8800048828125,
+    "regularMarketDayLow": 1568.4200439453125,
+    "regularMarketVolume": 2931736576,
     "currency": "USD",
     "fullExchangeName": "CCC",
     "marketState": "REGULAR",
-    "lastUpdated": 1798240824124,
+    "lastUpdated": 1798254474322,
     "dataStatus": "realtime",
     "dataSource": "GitHub Actions (Yahoo Finance chart-meta)"
   }
